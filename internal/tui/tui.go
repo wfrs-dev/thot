@@ -11,12 +11,6 @@ import (
 	"github.com/charmbracelet/lipgloss"
 )
 
-const header = `┌──────────┬─────────────────────────────┐
-│ ┏┳┓┓     │                             │
-│  ┃ ┣┓┏┓╋ │ Aplicación CLI minimalista  │
-│  ┻ ┛┗┗┛┗ │ para practicar mecanografía │
-└──────────┴─────────────────────────────┘`
-
 type TUIModel struct {
 	targetText    []rune
 	typedText     []rune
@@ -229,5 +223,5 @@ func (m TUIModel) View() string {
 		footer.WriteString("\n" + Style("stats").Bold(true).Render("¡Prueba completada con éxito! Presiona ESC para salir.\n"))
 	}
 
-	return header + "\n\n" + textInput + "\n\n" + stats.String() + "\n\n" + footer.String() + "\n"
+	return Header + "\n\n" + textInput + "\n\n" + stats.String() + "\n\n" + footer.String() + "\n"
 }

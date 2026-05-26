@@ -4,6 +4,12 @@ import "github.com/charmbracelet/lipgloss"
 
 var colors map[string]lipgloss.Style
 
+const Header = `┌──────────┬─────────────────────────────┐
+│ ┏┳┓┓     │                             │
+│  ┃ ┣┓┏┓╋ │ Aplicación CLI minimalista  │
+│  ┻ ┛┗┗┛┗ │ para practicar mecanografía │
+└──────────┴─────────────────────────────┘`
+
 func init() {
 	colors = map[string]lipgloss.Style{
 		"correct":   lipgloss.NewStyle().Foreground(lipgloss.Color("10")),
