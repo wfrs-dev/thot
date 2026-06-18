@@ -22,13 +22,11 @@ tasks:
           {{.SrcMain}}
   build-linux:
     desc: 'Genera el binario ejecutable para Linux'
-    deps: [clean]
     cmds:
       - task: build
         vars: {GOOS: linux, GOARCH: amd64, Ext: ""}
   build-windows:
     desc: 'Genera el binario ejecutable para Windows'
-    deps: [clean]
     cmds:
       - task: build
         vars: {GOOS: windows, GOARCH: amd64, Ext: ".exe"}
